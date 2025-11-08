@@ -11,7 +11,7 @@ if (inputMin < inputMax ){
 const result = Math.floor(Math.random() * (inputMax - inputMin +1)) + inputMin;
 chosenNumber.innerHTML = result 
 
-}else chosenNumber.innerHTML = 'primeiro número sempre maior '
+}else chosenNumber.innerHTML = 'primeiro número sempre maior que o segundo '
 
 }
 
